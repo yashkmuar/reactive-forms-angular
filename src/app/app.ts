@@ -16,4 +16,8 @@ export class App {
   displayEvent(){
     console.log(this.name.value,this.password.value);
   }
+  setValues(){
+    this.name.setValue('admin');
+    this.password.setValue('admin123');
+  }
 }
