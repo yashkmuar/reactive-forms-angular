@@ -12,4 +12,8 @@ export class App {
   protected readonly title = signal('reactive-forms');
   name=new FormControl();
   password=new FormControl();
+
+  displayEvent(){
+    console.log(this.name.value,this.password.value);
+  }
 }

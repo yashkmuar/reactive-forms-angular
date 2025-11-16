@@ -4,8 +4,9 @@
   <input type="text" placeholder="enter Name" [formControl]="name">
   <br>
   <br>
-  <input type="text" placeholder="enter password">
+  <input type="text" placeholder="enter password" [formControl]="password">
   <br><br>
-  <button>Login</button>
-  <h3>{{name.value}}</h3>
+  <button type="button" (click)="displayEvent()">Login</button>
+  <!-- <h3>{{name.value}}</h3>
+  <h3>{{password.value}}</h3> -->
 </form>
